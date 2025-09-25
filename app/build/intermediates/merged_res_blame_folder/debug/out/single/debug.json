@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.smbpics.app-merged_res-37:/layout_connection_dialog.xml.flat",
+        "source": "com.smbpics.app-main-39:/layout/connection_dialog.xml"
+    },
+    {
+        "merged": "com.smbpics.app-merged_res-37:/drawable_button_selector.xml.flat",
+        "source": "com.smbpics.app-main-39:/drawable/button_selector.xml"
+    },
+    {
+        "merged": "com.smbpics.app-merged_res-37:/drawable_ic_image.xml.flat",
+        "source": "com.smbpics.app-main-39:/drawable/ic_image.xml"
+    },
+    {
+        "merged": "com.smbpics.app-merged_res-37:/drawable_edit_text_background.xml.flat",
+        "source": "com.smbpics.app-main-39:/drawable/edit_text_background.xml"
+    },
+    {
+        "merged": "com.smbpics.app-merged_res-37:/layout_file_item.xml.flat",
+        "source": "com.smbpics.app-main-39:/layout/file_item.xml"
+    },
+    {
+        "merged": "com.smbpics.app-merged_res-37:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.smbpics.app-main-39:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.smbpics.app-merged_res-37:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.smbpics.app-main-39:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.smbpics.app-merged_res-37:/drawable_search_background.xml.flat",
+        "source": "com.smbpics.app-main-39:/drawable/search_background.xml"
+    },
+    {
+        "merged": "com.smbpics.app-merged_res-37:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.smbpics.app-main-39:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.smbpics.app-merged_res-37:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.smbpics.app-main-39:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.smbpics.app-merged_res-37:/drawable_banner.png.flat",
+        "source": "com.smbpics.app-main-39:/drawable/banner.png"
+    },
+    {
+        "merged": "com.smbpics.app-merged_res-37:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.smbpics.app-main-39:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.smbpics.app-merged_res-37:/drawable_ic_folder.xml.flat",
+        "source": "com.smbpics.app-main-39:/drawable/ic_folder.xml"
+    },
+    {
+        "merged": "com.smbpics.app-merged_res-37:/drawable_button_text_selector.xml.flat",
+        "source": "com.smbpics.app-main-39:/drawable/button_text_selector.xml"
+    },
+    {
+        "merged": "com.smbpics.app-merged_res-37:/layout_activity_main.xml.flat",
+        "source": "com.smbpics.app-main-39:/layout/activity_main.xml"
+    }
+]

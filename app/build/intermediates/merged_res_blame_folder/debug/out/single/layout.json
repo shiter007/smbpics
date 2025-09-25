@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.smbpics.app-mergeDebugResources-36:/layout/connection_dialog.xml",
+        "source": "com.smbpics.app-main-39:/layout/connection_dialog.xml"
+    },
+    {
+        "merged": "com.smbpics.app-mergeDebugResources-36:/layout/activity_main.xml",
+        "source": "com.smbpics.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.smbpics.app-mergeDebugResources-36:/layout/file_item.xml",
+        "source": "com.smbpics.app-main-39:/layout/file_item.xml"
+    }
+]
