@@ -3484,7 +3484,9 @@ drawable btn_radio_off_mtrl
 drawable btn_radio_off_to_on_mtrl_animation
 drawable btn_radio_on_mtrl
 drawable btn_radio_on_to_off_mtrl_animation
+drawable button_focused_selector
 drawable button_selector
+drawable button_text_focused_selector
 drawable button_text_selector
 drawable design_fab_background
 drawable design_ic_visibility
@@ -3512,6 +3514,8 @@ drawable ic_mtrl_chip_checked_black
 drawable ic_mtrl_chip_checked_circle
 drawable ic_mtrl_chip_close_circle
 drawable ic_search_black_24
+drawable image_view_selector
+drawable item_selector
 drawable lb_action_bg
 drawable lb_action_bg_focused
 drawable lb_background
@@ -3635,6 +3639,7 @@ drawable notification_template_icon_low_bg
 drawable notification_tile_bg
 drawable notify_panel_notification_icon_bg
 drawable search_background
+drawable search_background_focused
 drawable test_level_drawable
 drawable tooltip_frame_dark
 drawable tooltip_frame_light
@@ -3774,6 +3779,8 @@ id browse_headers
 id browse_headers_dock
 id browse_headers_root
 id browse_title_group
+id btnAutoPlay
+id btnBack
 id btnBrowse
 id btnCancel
 id btnClear
@@ -3919,6 +3926,8 @@ id floating
 id foreground_container
 id forever
 id fragment_container_view_tag
+id frameLeft
+id frameRight
 id frost
 id fullscreen_header
 id ghost_view
@@ -4261,6 +4270,7 @@ id stretch
 id submenuarrow
 id submit_area
 id supportScrollUp
+id switchAutoConnect
 id tabMode
 id tag_accessibility_actions
 id tag_accessibility_clickable_spans

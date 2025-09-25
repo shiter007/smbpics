@@ -26,13 +26,13 @@
             android:textStyle="bold" />
 
         <Button
-            android:id="@+id/btnConnect"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="连接"
-            android:background="@drawable/button_selector"
-            android:textColor="@drawable/button_text_selector"
-            android:layout_marginEnd="8dp" />
+                android:id="@+id/btnConnect"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="连接"
+                android:background="@drawable/button_focused_selector"
+                android:textColor="@drawable/button_text_focused_selector"
+                android:layout_marginEnd="8dp"/>
 
         <Spinner
             android:id="@+id/spinnerSort"
@@ -53,26 +53,114 @@
     </LinearLayout>
 
     <!-- Main Content Area -->
-    <FrameLayout
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="1">
+        android:layout_weight="1"
+        android:orientation="vertical">
 
-        <!-- Dual Image Display -->
+        <!-- Navigation Controls -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:orientation="horizontal"
+            android:background="#1A1A1A"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/btnPrevious"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="上一页"
+                android:background="@drawable/button_focused_selector"
+                android:textColor="@drawable/button_text_focused_selector"
+                android:layout_marginEnd="16dp" />
+
+            <TextView
+                android:id="@+id/tvPageInfo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1 / 2000"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:layout_marginHorizontal="16dp" />
+
+            <Button
+                android:id="@+id/btnNext"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="下一页"
+                android:background="@drawable/button_focused_selector"
+                android:textColor="@drawable/button_text_focused_selector"
+                android:layout_marginStart="16dp" />
+
+            <Button
+                android:id="@+id/btnAutoPlay"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="自动播放"
+                android:background="@drawable/button_focused_selector"
+                android:textColor="@drawable/button_text_focused_selector"
+                android:layout_marginStart="16dp" />
+
+            <Button
+                android:id="@+id/btnBrowse"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="浏览"
+                android:background="@drawable/button_focused_selector"
+                android:textColor="@drawable/button_text_focused_selector"
+                android:layout_marginStart="16dp" />
+
+            <Button
+                android:id="@+id/btnBack"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="返回"
+                android:background="@drawable/button_focused_selector"
+                android:textColor="@drawable/button_text_focused_selector"
+                android:layout_marginStart="16dp" />
+
+        </LinearLayout>
+
+        <!-- File Browser Area -->
+        <LinearLayout
+            android:id="@+id/layoutFileBrowser"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:background="#1A1A1A"
+            android:visibility="gone">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerViewFiles"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="16dp" />
+
+        </LinearLayout>
+
+        <!-- Dual Image Display Area (At Bottom in Image Mode) -->
         <LinearLayout
             android:id="@+id/layoutDualImage"
             android:layout_width="match_parent"
-            android:layout_height="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
             android:orientation="horizontal"
+            android:background="#000000"
             android:visibility="visible">
 
             <!-- Left Image -->
             <FrameLayout
+                android:id="@+id/frameLeft"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:layout_margin="8dp"
-                android:background="#333333">
+                android:background="@drawable/image_view_selector"
+                android:focusable="true"
+                android:focusableInTouchMode="true">
 
                 <ImageView
                     android:id="@+id/imageViewLeft"
@@ -81,7 +169,8 @@
                     android:scaleType="fitCenter"
                     android:background="#222222"
                     android:focusable="true"
-                    android:focusableInTouchMode="true" />
+                    android:focusableInTouchMode="true"
+                    android:layout_margin="4dp" />
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -111,11 +200,14 @@
 
             <!-- Right Image -->
             <FrameLayout
+                android:id="@+id/frameRight"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:layout_margin="8dp"
-                android:background="#333333">
+                android:background="@drawable/image_view_selector"
+                android:focusable="true"
+                android:focusableInTouchMode="true">
 
                 <ImageView
                     android:id="@+id/imageViewRight"
@@ -124,7 +216,8 @@
                     android:scaleType="fitCenter"
                     android:background="#222222"
                     android:focusable="true"
-                    android:focusableInTouchMode="true" />
+                    android:focusableInTouchMode="true"
+                    android:layout_margin="4dp" />
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -153,68 +246,6 @@
             </FrameLayout>
 
         </LinearLayout>
-
-        <!-- File Browser -->
-        <LinearLayout
-            android:id="@+id/layoutFileBrowser"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:orientation="vertical"
-            android:visibility="gone">
-
-            <androidx.recyclerview.widget.RecyclerView
-                android:id="@+id/recyclerViewFiles"
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:padding="16dp" />
-
-        </LinearLayout>
-
-    </FrameLayout>
-
-    <!-- Bottom Navigation -->
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="60dp"
-        android:orientation="horizontal"
-        android:background="#1A1A1A"
-        android:gravity="center">
-
-        <Button
-            android:id="@+id/btnPrevious"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="上一页"
-            android:background="@drawable/button_selector"
-            android:textColor="@drawable/button_text_selector"
-            android:layout_marginEnd="16dp" />
-
-        <TextView
-            android:id="@+id/tvPageInfo"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="1 / 100"
-            android:textColor="#FFFFFF"
-            android:textSize="16sp"
-            android:layout_marginHorizontal="16dp" />
-
-        <Button
-            android:id="@+id/btnNext"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="下一页"
-            android:background="@drawable/button_selector"
-            android:textColor="@drawable/button_text_selector"
-            android:layout_marginStart="16dp" />
-
-        <Button
-            android:id="@+id/btnBrowse"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="浏览"
-            android:background="@drawable/button_selector"
-            android:textColor="@drawable/button_text_selector"
-            android:layout_marginStart="32dp" />
 
     </LinearLayout>
 

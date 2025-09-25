@@ -6,6 +6,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.EditText;
+import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.Spinner;
@@ -25,6 +26,12 @@ public final class ActivityMainBinding implements ViewBinding {
   private final LinearLayout rootView;
 
   @NonNull
+  public final Button btnAutoPlay;
+
+  @NonNull
+  public final Button btnBack;
+
+  @NonNull
   public final Button btnBrowse;
 
   @NonNull
@@ -38,6 +45,12 @@ public final class ActivityMainBinding implements ViewBinding {
 
   @NonNull
   public final EditText etSearch;
+
+  @NonNull
+  public final FrameLayout frameLeft;
+
+  @NonNull
+  public final FrameLayout frameRight;
 
   @NonNull
   public final ImageView imageViewLeft;
@@ -75,21 +88,26 @@ public final class ActivityMainBinding implements ViewBinding {
   @NonNull
   public final TextView tvTitle;
 
-  private ActivityMainBinding(@NonNull LinearLayout rootView, @NonNull Button btnBrowse,
-      @NonNull Button btnConnect, @NonNull Button btnNext, @NonNull Button btnPrevious,
-      @NonNull EditText etSearch, @NonNull ImageView imageViewLeft,
-      @NonNull ImageView imageViewRight, @NonNull LinearLayout layoutDualImage,
-      @NonNull LinearLayout layoutFileBrowser, @NonNull RecyclerView recyclerViewFiles,
-      @NonNull Spinner spinnerSort, @NonNull TextView tvLeftImageInfo,
-      @NonNull TextView tvLeftImageName, @NonNull TextView tvPageInfo,
-      @NonNull TextView tvRightImageInfo, @NonNull TextView tvRightImageName,
-      @NonNull TextView tvTitle) {
+  private ActivityMainBinding(@NonNull LinearLayout rootView, @NonNull Button btnAutoPlay,
+      @NonNull Button btnBack, @NonNull Button btnBrowse, @NonNull Button btnConnect,
+      @NonNull Button btnNext, @NonNull Button btnPrevious, @NonNull EditText etSearch,
+      @NonNull FrameLayout frameLeft, @NonNull FrameLayout frameRight,
+      @NonNull ImageView imageViewLeft, @NonNull ImageView imageViewRight,
+      @NonNull LinearLayout layoutDualImage, @NonNull LinearLayout layoutFileBrowser,
+      @NonNull RecyclerView recyclerViewFiles, @NonNull Spinner spinnerSort,
+      @NonNull TextView tvLeftImageInfo, @NonNull TextView tvLeftImageName,
+      @NonNull TextView tvPageInfo, @NonNull TextView tvRightImageInfo,
+      @NonNull TextView tvRightImageName, @NonNull TextView tvTitle) {
     this.rootView = rootView;
+    this.btnAutoPlay = btnAutoPlay;
+    this.btnBack = btnBack;
     this.btnBrowse = btnBrowse;
     this.btnConnect = btnConnect;
     this.btnNext = btnNext;
     this.btnPrevious = btnPrevious;
     this.etSearch = etSearch;
+    this.frameLeft = frameLeft;
+    this.frameRight = frameRight;
     this.imageViewLeft = imageViewLeft;
     this.imageViewRight = imageViewRight;
     this.layoutDualImage = layoutDualImage;
@@ -131,6 +149,18 @@ public final class ActivityMainBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.btnAutoPlay;
+      Button btnAutoPlay = ViewBindings.findChildViewById(rootView, id);
+      if (btnAutoPlay == null) {
+        break missingId;
+      }
+
+      id = R.id.btnBack;
+      Button btnBack = ViewBindings.findChildViewById(rootView, id);
+      if (btnBack == null) {
+        break missingId;
+      }
+
       id = R.id.btnBrowse;
       Button btnBrowse = ViewBindings.findChildViewById(rootView, id);
       if (btnBrowse == null) {
@@ -158,6 +188,18 @@ public final class ActivityMainBinding implements ViewBinding {
       id = R.id.etSearch;
       EditText etSearch = ViewBindings.findChildViewById(rootView, id);
       if (etSearch == null) {
+        break missingId;
+      }
+
+      id = R.id.frameLeft;
+      FrameLayout frameLeft = ViewBindings.findChildViewById(rootView, id);
+      if (frameLeft == null) {
+        break missingId;
+      }
+
+      id = R.id.frameRight;
+      FrameLayout frameRight = ViewBindings.findChildViewById(rootView, id);
+      if (frameRight == null) {
         break missingId;
       }
 
@@ -233,10 +275,11 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityMainBinding((LinearLayout) rootView, btnBrowse, btnConnect, btnNext,
-          btnPrevious, etSearch, imageViewLeft, imageViewRight, layoutDualImage, layoutFileBrowser,
-          recyclerViewFiles, spinnerSort, tvLeftImageInfo, tvLeftImageName, tvPageInfo,
-          tvRightImageInfo, tvRightImageName, tvTitle);
+      return new ActivityMainBinding((LinearLayout) rootView, btnAutoPlay, btnBack, btnBrowse,
+          btnConnect, btnNext, btnPrevious, etSearch, frameLeft, frameRight, imageViewLeft,
+          imageViewRight, layoutDualImage, layoutFileBrowser, recyclerViewFiles, spinnerSort,
+          tvLeftImageInfo, tvLeftImageName, tvPageInfo, tvRightImageInfo, tvRightImageName,
+          tvTitle);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

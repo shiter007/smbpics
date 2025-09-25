@@ -4,6 +4,10 @@
         "source": "com.smbpics.app-main-39:/layout/connection_dialog.xml"
     },
     {
+        "merged": "com.smbpics.app-merged_res-37:/drawable_button_text_focused_selector.xml.flat",
+        "source": "com.smbpics.app-main-39:/drawable/button_text_focused_selector.xml"
+    },
+    {
         "merged": "com.smbpics.app-merged_res-37:/drawable_button_selector.xml.flat",
         "source": "com.smbpics.app-main-39:/drawable/button_selector.xml"
     },
@@ -28,6 +32,10 @@
         "source": "com.smbpics.app-main-39:/mipmap-mdpi/ic_launcher.png"
     },
     {
+        "merged": "com.smbpics.app-merged_res-37:/drawable_button_focused_selector.xml.flat",
+        "source": "com.smbpics.app-main-39:/drawable/button_focused_selector.xml"
+    },
+    {
         "merged": "com.smbpics.app-merged_res-37:/drawable_search_background.xml.flat",
         "source": "com.smbpics.app-main-39:/drawable/search_background.xml"
     },
@@ -36,8 +44,16 @@
         "source": "com.smbpics.app-main-39:/mipmap-hdpi/ic_launcher.png"
     },
     {
+        "merged": "com.smbpics.app-merged_res-37:/drawable_image_view_selector.xml.flat",
+        "source": "com.smbpics.app-main-39:/drawable/image_view_selector.xml"
+    },
+    {
         "merged": "com.smbpics.app-merged_res-37:/mipmap-xxhdpi_ic_launcher.png.flat",
         "source": "com.smbpics.app-main-39:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.smbpics.app-merged_res-37:/drawable_search_background_focused.xml.flat",
+        "source": "com.smbpics.app-main-39:/drawable/search_background_focused.xml"
     },
     {
         "merged": "com.smbpics.app-merged_res-37:/drawable_banner.png.flat",
@@ -46,6 +62,10 @@
     {
         "merged": "com.smbpics.app-merged_res-37:/mipmap-xhdpi_ic_launcher.png.flat",
         "source": "com.smbpics.app-main-39:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.smbpics.app-merged_res-37:/drawable_item_selector.xml.flat",
+        "source": "com.smbpics.app-main-39:/drawable/item_selector.xml"
     },
     {
         "merged": "com.smbpics.app-merged_res-37:/drawable_ic_folder.xml.flat",

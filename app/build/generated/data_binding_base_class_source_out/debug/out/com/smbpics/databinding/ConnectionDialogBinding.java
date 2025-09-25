@@ -7,6 +7,7 @@ import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.LinearLayout;
+import android.widget.Switch;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.viewbinding.ViewBinding;
@@ -41,10 +42,13 @@ public final class ConnectionDialogBinding implements ViewBinding {
   @NonNull
   public final EditText etUsername;
 
+  @NonNull
+  public final Switch switchAutoConnect;
+
   private ConnectionDialogBinding(@NonNull LinearLayout rootView, @NonNull Button btnCancel,
       @NonNull Button btnClear, @NonNull Button btnConnect, @NonNull EditText etPassword,
       @NonNull EditText etServerAddress, @NonNull EditText etShareName,
-      @NonNull EditText etUsername) {
+      @NonNull EditText etUsername, @NonNull Switch switchAutoConnect) {
     this.rootView = rootView;
     this.btnCancel = btnCancel;
     this.btnClear = btnClear;
@@ -53,6 +57,7 @@ public final class ConnectionDialogBinding implements ViewBinding {
     this.etServerAddress = etServerAddress;
     this.etShareName = etShareName;
     this.etUsername = etUsername;
+    this.switchAutoConnect = switchAutoConnect;
   }
 
   @Override
@@ -124,8 +129,14 @@ public final class ConnectionDialogBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.switchAutoConnect;
+      Switch switchAutoConnect = ViewBindings.findChildViewById(rootView, id);
+      if (switchAutoConnect == null) {
+        break missingId;
+      }
+
       return new ConnectionDialogBinding((LinearLayout) rootView, btnCancel, btnClear, btnConnect,
-          etPassword, etServerAddress, etShareName, etUsername);
+          etPassword, etServerAddress, etShareName, etUsername, switchAutoConnect);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

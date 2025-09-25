@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Focused state - bright white -->
+    <item android:state_focused="true" android:color="#FFFFFF"/>
+    <!-- Pressed state -->
+    <item android:state_pressed="true" android:color="#E0E0E0"/>
+    <!-- Default state -->
+    <item android:color="#BDBDBD"/>
+</selector>
